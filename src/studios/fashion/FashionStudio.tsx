@@ -1,0 +1,3 @@
+export default function FashionStudio() {
+  return <section className="studio-panel"><span className="eyebrow">FASHION STUDIO</span><h2>Fashion design workspace</h2><p className="muted">The mannequin library, body customization, garment drafting, editable clothing, fabric materials, posing and cloth simulation are planned for upcoming implementation.</p><div className="studio-grid"><div className="placeholder">Mannequin workspace<br/>Coming in a later development step</div><div className="placeholder">Garment design tools<br/>Coming in a later development step</div></div></section>;
+}
