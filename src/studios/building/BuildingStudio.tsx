@@ -1,0 +1,3 @@
+export default function BuildingStudio() {
+  return <section className="studio-panel"><span className="eyebrow">BUILDING STUDIO</span><h2>Architectural workspace</h2><p className="muted">The 2D floor-plan editor, editable walls, dimensions, room naming, furniture library, exterior design and walkthrough mode are planned for upcoming implementation.</p><div className="studio-grid"><div className="placeholder">2D floor plan editor<br/>Coming in a later development step</div><div className="placeholder">3D building viewport<br/>Starter 3D viewer is available on the home screen</div></div></section>;
+}
